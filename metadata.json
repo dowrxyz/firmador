@@ -1,0 +1,6 @@
+{
+  "name": "FirmaDigital PDF",
+  "description": "Aplicación para firmar documentos PDF con un certificado .p12 o .pfx",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
